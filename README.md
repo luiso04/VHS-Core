@@ -2,7 +2,7 @@
 
 
 
-Proyecto desarrollado como \*\*Trabajo Fin de Grado en Ingeniería Informática\*\*.  
+Proyecto desarrollado como \*\*Trabajo Fin de Grado en Desarrollo de Aplicaciones Web\*\*.  
 
 Consiste en el diseño e implementación de un \*\*videoclub virtual\*\* que permite la gestión de usuarios, catálogo audiovisual y consumo de información externa mediante la API de \*\*TheMovieDB (TMDb)\*\*.
 
