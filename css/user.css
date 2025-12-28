@@ -1,0 +1,132 @@
+/* ======== ESTILO GENERAL ======== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #f2f2f2;
+}
+
+/* ======== TITULOS ======== */
+h1 {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 28px;
+}
+
+/* ======== CABECERA ======== */
+header {
+  padding: 15px;
+  border-bottom: 1px solid #333;
+}
+
+.searchbar {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 10px auto;
+  max-width: 400px; 
+}
+
+.searchbar input {
+  flex: 1;
+  padding: 8px;
+  background: #222;
+  border: 1px solid #444;
+  color: white;
+}
+
+.searchbar button {
+  padding: 8px 12px;
+  background: #68a3ff;
+  border: none;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ======== GRID DE PELICULAS ======== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px;
+  padding: 16px;
+}
+
+.card {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  padding: 8px;
+}
+
+.poster {
+  width: 100%;
+  aspect-ratio: 2/3;
+  background: #000 center/cover no-repeat;
+}
+
+.title {
+  font-weight: bold;
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.meta {
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #ccc;
+}
+
+.overview {
+  font-size: 13px;
+  color: #ddd;
+  margin-bottom: 10px;
+}
+
+/* ======== FORMULARIOS ======== */
+form {
+  margin: 20px auto;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+form input,
+form select {
+  padding: 8px;
+  margin-bottom: 12px;
+  background: #222;
+  border: 1px solid #444;
+  color: #fff;
+}
+
+form button {
+  padding: 10px;
+  border: none;
+  background: #68a3ff;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ======== TABLAS ======== */
+.contenedor-tabla {
+  width: 50%;
+  margin: 20px auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1a1a1a;
+  border: 1px solid #333;
+}
+
+th, td {
+  padding: 8px;
+  border: 1px solid #333;
+  text-align: center;
+}

@@ -1,0 +1,8 @@
+.env
+*.env
+/vendor/
+/target/
+.idea/
+.vscode/
+*.iml
+*.log

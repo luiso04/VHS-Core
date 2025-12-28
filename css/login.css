@@ -1,0 +1,84 @@
+/* ======== ESTILO GENERAL ======== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f1115;
+  color: white;
+}
+
+/* Caja centrada */
+#contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Contenido interior */
+#central {
+  width: 100%;
+  max-width: 320px;
+}
+
+/* Título */
+.titulo {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Caja del login */
+#login {
+  background: #191c22;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+/* Inputs */
+#login input {
+  width: 100%;
+  padding: 10px;  
+  margin-bottom: 12px;
+  border: none; 
+  border-radius: 4px;
+  background: #fff;
+  color: #000;
+  box-sizing: border-box;
+}
+
+/* Botón */
+#login button {
+  width: 100%;
+  padding: 10px;
+  background: #68a3ff;
+  border: none;
+  border-radius: 4px;
+  color: #0f1115;
+  font-weight: bold;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+
+#login button:hover {
+  background: #81b4ff;
+}
+
+/* Enlaces inferiores */
+.pie-form,
+.inferior {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.pie-form a,
+.inferior a {
+  color: #68a3ff;
+  text-decoration: none;
+}
+
+.pie-form a:hover,
+.inferior a:hover {
+  text-decoration: underline;
+}
