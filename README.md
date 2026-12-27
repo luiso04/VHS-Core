@@ -3,6 +3,8 @@
 Proyecto desarrollado como **Trabajo Fin de Grado en Desarrollo de Aplicaciones Web**.
 Consiste en el diseño e implementación de un **videoclub virtual** que permite la gestión de usuarios, catálogo audiovisual y consumo de información externa mediante la API de **TheMovieDB (TMDb)**.
 
+> **Nota académica:** Este repositorio se conserva como proyecto histórico de TFG con fines educativos y de archivo. **No está pensado para producción** sin refactorizar previamente la capa de autenticación y acceso a datos (consultas preparadas, sesiones PHP, escape de salida HTML y hashing de contraseñas con `password_hash`).
+
 ---
 
 ## Descripción general
